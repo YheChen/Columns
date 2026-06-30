@@ -1,0 +1,19 @@
+{
+  "name": "columns-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser remake of a MIPS Assembly Columns game (CSC258 final project).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "tone": "^15.0.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

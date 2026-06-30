@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Columns - Web Remake</title>
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1 class="app__title">COLUMNS</h1>
+        <p class="app__subtitle">Remake of my 258 project</p>
+      </header>
+
+      <div class="layout">
+        <section class="board-wrap">
+          <canvas id="board" class="board"></canvas>
+
+          <!-- Overlays -->
+          <div id="overlay-start" class="overlay">
+            <div class="overlay__panel">
+              <h2>COLUMNS</h2>
+              <p>
+                Match 3 or more of the same color<br />horizontally,
+                vertically, or diagonally.
+              </p>
+              <button id="btn-start" class="btn">Start Game</button>
+              <p class="overlay__hint">(audio starts on first interaction)</p>
+            </div>
+          </div>
+
+          <div id="overlay-pause" class="overlay hidden">
+            <div class="overlay__panel">
+              <h2>PAUSED</h2>
+              <p>Press <kbd>P</kbd> to resume.</p>
+            </div>
+          </div>
+
+          <div id="overlay-gameover" class="overlay hidden">
+            <div class="overlay__panel">
+              <h2>GAME OVER</h2>
+              <p>Final score: <span id="final-score">0</span></p>
+              <button id="btn-retry" class="btn">Play Again</button>
+              <p class="overlay__hint">or press <kbd>R</kbd></p>
+            </div>
+          </div>
+        </section>
+
+        <aside class="panel">
+          <div class="stat">
+            <span class="stat__label">Score</span>
+            <span id="score" class="stat__value">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat__label">Speed</span>
+            <span id="speed" class="stat__value">1.0×</span>
+          </div>
+
+          <div class="panel__section">
+            <span class="stat__label">Next</span>
+            <canvas id="preview" class="preview"></canvas>
+          </div>
+
+          <div class="panel__section controls">
+            <span class="stat__label">Controls</span>
+            <ul>
+              <li><kbd>←</kbd> <kbd>A</kbd> move left</li>
+              <li><kbd>→</kbd> <kbd>D</kbd> move right</li>
+              <li><kbd>↓</kbd> <kbd>S</kbd> soft drop</li>
+              <li><kbd>↑</kbd> <kbd>W</kbd> <kbd>Space</kbd> cycle colors</li>
+              <li><kbd>P</kbd> pause</li>
+              <li><kbd>R</kbd> restart</li>
+            </ul>
+          </div>
+
+          <button id="btn-mute" class="btn btn--ghost">🔊 Mute</button>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
